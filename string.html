@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //1. Create string variable name
+        let name = "Shreya";
+        console.log(name);
+
+        //2. Concatenate 'Hello' and 'World'
+        let str1 = "Hello";
+        let str2 = "World";
+        console.log(str1 + " " + str2);
+
+        //3. Length of the string 'iGAP Technologies'
+        let str3 = "iGAP Technologies";
+        console.log(str3.length);
+
+        //4. Print first character of 'Python'
+        let str4 = "Python";
+        console.log(str4[0]);
+
+        //5. Print the last character of 'Python'
+        let str5 = "Python";
+        console.log(str5[str5.length - 1]);
+
+        //6. Print the first 4 characters of 'Technology'
+        let str = "Technology";
+        console.log(str.slice(0, 4));
+
+        //7. Print all characters from index 3 to the end of 'Technology'
+        let str6 = "Technology";
+        console.log(str6.slice(3));
+
+        //8. Print the first 5 characters of 'Programming'
+        let str7 = "Programming";
+        console.log(str7.slice(0, 5));
+
+        //9. Extract 'Learning' from 'MachineLearning'
+        let str8 = "MachineLearning";
+        console.log(str8.slice(7));
+
+        //10. Reverse the string 'Python' using slicing.
+        let str9 = "Python";
+        console.log(str9.split("").reverse().join(""));
+
+        //11. Convert 'PYTHON' to lowercase.
+        let str10 = "PYTHON";
+        console.log(str10.toLowerCase());
+
+        //12. Convert 'machine learning' to uppercase.
+        let str11 = "machine learning";
+        console.log(str11.toUpperCase());
+
+        //13. Convert 'hello world' to title case.
+        let str12 = "hello world";
+        console.log(str12.charAt(0).toUpperCase() + str12.slice(1));
+
+        //14. Apply swapcase() on 'PyThOn'.
+        let str13 = "PyThOn";
+        console.log(str13.split("").map(char => char === char.toUpperCase() ? char.toLowerCase() : char.toUpperCase()).join(""));
+
+        //15. Convert 'pYtHoN PrOgRaMmInG' to proper title case.
+        let str14 = "pYtHoN PrOgRaMmInG";
+        console.log(str14.charAt(0).toUpperCase() + str14.slice(1).toLowerCase());
+
+        //16. Replace 'Python' with 'Java' in 'I love Python'.
+        let str15 = "I love Python";
+        console.log(str15.replace("Python", "Java"));
+
+        //17. Remove leading and trailing spaces from a string.
+        let str16 = "  Hello World  ";
+        console.log(str16.trim());
+        
+        //18. Replace all spaces with underscores.
+        let str17 = "Hello World";
+        console.log(str17.replace(/ /g, "_"));
+        
+        //19. Replace all occurrences of 'a' with '@'.
+        let str18 = "banana";
+        console.log(str18.replace(/a/g, "@"));
+        
+        //20. Remove extra spaces from user input.
+        let str19 = "  Hello World  ";
+        console.log(str19.trim());
+       
+        //21. Check whether 'Python' contains only letters.
+        let str20 = "Python";
+        console.log(str20.match(/^[a-zA-Z]+$/));
+        
+        //22. Check whether '12345' contains only digits.
+        let str21 = "12345";
+        console.log(str21.match(/^[0-9]+$/));
+        
+        //23. Check whether 'Python123' is alphanumeric.
+        let str22 = "Python123";
+        console.log(str22.match(/^[a-zA-Z0-9]+$/));
+        
+        //24. Check whether 'python' is lowercase.
+        let str23 = "python";
+        console.log(str23 === str23.toLowerCase());
+        
+        //25. Check whether 'PYTHON' is uppercase.
+        let str24 = "PYTHON";
+        console.log(str24 === str24.toUpperCase());
+
+
+
+    </script>
+</body>
+
+</html>
